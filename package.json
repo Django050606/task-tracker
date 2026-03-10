@@ -1,0 +1,5 @@
+{
+  "devDependencies": {
+    "@types/mssql": "^9.1.9"
+  }
+}

@@ -4,11 +4,11 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 const config: sql.config = {
-  server: process.env.DB_SERVER || 'localhost',
+  server: process.env.DB_SERVER || 'LOSHADKA',
   port: parseInt(process.env.DB_PORT || '1433'),
   database: process.env.DB_NAME || 'task_tracker',
-  user: process.env.DB_USER || 'sa',
-  password: process.env.DB_PASSWORD || '',
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
   options: {
     encrypt: false,
     trustServerCertificate: true,
